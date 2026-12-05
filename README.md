@@ -69,4 +69,6 @@ The system is currently designed and tested in a virtual environment using Tinke
 
 The following image shows the greenhouse automation circuit designed using Tinkercad Circuits.
 
-![Arduino Smart Greenhouse Circuit](greenhouse monitoring system.png)
+green house components named.jpeg
+greenhouse monitoring system.png
+greenhouse monitor 2.png
