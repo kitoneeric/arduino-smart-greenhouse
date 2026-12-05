@@ -56,7 +56,7 @@ The system is programmed using Arduino C/C++ in the Arduino IDE.
 - Mobile phone monitoring.
 - Data logging.
 - Improved environmental sensors.
-- ## 9. Project Implementation
+-## 9. Project Implementation
 
 - **Simulation Platform:** Tinkercad Circuits
 - **Microcontroller:** Arduino UNO
@@ -67,8 +67,16 @@ The system is currently designed and tested in a virtual environment using Tinke
 
 ## 10. Circuit Simulation
 
-The following image shows the greenhouse automation circuit designed using Tinkercad Circuits.
+The following images show the greenhouse automation circuit designed using Tinkercad Circuits.
 
-green house components named.jpeg
-greenhouse monitoring system.png
-greenhouse monitor 2.png
+### Circuit Components
+
+![Greenhouse Components](green house components named.jpeg)
+
+### Greenhouse Monitoring System
+
+![Greenhouse Monitoring System](greenhouse monitoring system.png)
+
+### Additional Circuit View
+
+![Greenhouse Monitor](greenhouse monitor 2.png)
