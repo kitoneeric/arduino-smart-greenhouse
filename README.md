@@ -56,6 +56,7 @@ The system is programmed using Arduino C/C++ in the Arduino IDE.
 - Mobile phone monitoring.
 - Data logging.
 - Improved environmental sensors.
+
 ## 9. Project Implementation
 
 - **Simulation Platform:** Tinkercad Circuits
