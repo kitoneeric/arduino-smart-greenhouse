@@ -64,3 +64,9 @@ The system is programmed using Arduino C/C++ in the Arduino IDE.
 - **Physical Prototype:** Not yet constructed
 
 The system is currently designed and tested in a virtual environment using Tinkercad Circuits. Physical implementation is planned as a future development.
+
+## 10. Circuit Simulation
+
+The following image shows the greenhouse automation circuit designed using Tinkercad Circuits.
+
+![Arduino Smart Greenhouse Circuit](greenhouse monitoring system.png)
